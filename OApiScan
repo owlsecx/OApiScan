@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+from oapiscan.common import *  # noqa
+from oapiscan.ui import *  # noqa
+from oapiscan.config import *  # noqa
+from oapiscan.findings import *  # noqa
+from oapiscan.http import *  # noqa
+from oapiscan.openapi import *  # noqa
+from oapiscan.checks import *  # noqa
+from oapiscan.graphql import *  # noqa
+from oapiscan.audit import *  # noqa
+from oapiscan.render import *  # noqa
+from oapiscan.cli import *  # noqa
+
+if __name__ == "__main__":
+    main()
