@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oapiscan"
+version = "1.0.0"
+description = "OApiScan: REST/GraphQL API security auditor (OpenAPI, OWASP API Top 10). Part of the OwlSec Toolkit."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OApiScan = "oapiscan.cli:main"
+
+[tool.setuptools]
+packages = ["oapiscan"]
