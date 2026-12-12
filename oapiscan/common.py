@@ -6,14 +6,14 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 1.0.0  — Professional Edition
+#   Version : 1.0  — Professional Edition
 #   License : MIT
 #   Python  : 3.8+
 #
 #   ⚠  AUTHORIZED TESTING ONLY — scan only APIs you own or have
 #      written permission to assess. Default mode is PASSIVE.
 #
-#   Changelog v1.0.0
+#   Changelog v1.0
 #   ─────────────────────────────────────────────────────────
 #   [NEW]  Own OpenAPI 2.0 (Swagger) / 3.0 / 3.1 JSON parser with
 #          local $ref resolution, servers / basePath, security
@@ -64,7 +64,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 
 
-__version__ = "1.0.0"
+__version__ = "1.0"
 
 
 __edition__ = "Professional Edition"
