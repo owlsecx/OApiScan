@@ -7,7 +7,7 @@
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
 #   Version : 1.0  — Professional Edition
-#   License : MIT
+#   License : GPL-3.0
 #   Python  : 3.8+
 #
 #   ⚠  AUTHORIZED TESTING ONLY — scan only APIs you own or have
